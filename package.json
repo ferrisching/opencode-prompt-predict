@@ -13,7 +13,9 @@
   "files": [
     "src",
     "gui",
-    "README.md"
+    "README.md",
+    "README_zh.md",
+    "LICENSE"
   ],
   "scripts": {
     "test": "node --test test/core.test.mjs",

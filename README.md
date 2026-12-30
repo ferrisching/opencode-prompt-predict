@@ -1,5 +1,10 @@
 # opencode-prompt-predict
 
+[![CI](https://github.com/ferrisching/opencode-prompt-predict/actions/workflows/ci.yml/badge.svg)](https://github.com/ferrisching/opencode-prompt-predict/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+
+English | [简体中文](./README_zh.md)
+
 Port of [`dsh-prompt-predict`](https://github.com/ferrisching/dsh-prompt-predict) to **OpenCode V2** (Server + RPC + Desktop GUI + TUI).
 
 After each assistant turn finishes and the session goes idle, it predicts the most useful next user message and renders it inline inside the OpenCode Desktop composer via `Composer.SetGhostText`.
