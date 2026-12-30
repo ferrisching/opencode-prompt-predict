@@ -1,0 +1,30 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "prompt-predict"
+name = "Prompt Predict"
+version = "0.1.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Predicts your next message as inline composer ghost text (Tab to accept, Esc to dismiss)."
+capabilities = ["server-rpc"]
+license = "MIT"
+
+[[settings_search]]
+id = "enabled"
+page = "prompt-predict"
+title = "Prompt Predict"
+description = "Enable or configure inline composer prompt predictions."
+keywords = "predict suggestion ghost tab"
+
+[[settings_search]]
+id = "language"
+page = "prompt-predict"
+title = "Suggestion language"
+description = "Auto-detect or force the language of predicted prompts (BCP-47)."
+keywords = "language locale chinese english bcp47"
+
+[[settings_search]]
+id = "uiLanguage"
+page = "prompt-predict"
+title = "Plugin UI language"
+description = "Follow the app language or pin English / Simplified Chinese."
+keywords = "ui language locale zh en"

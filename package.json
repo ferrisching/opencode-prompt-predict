@@ -1,0 +1,51 @@
+{
+  "name": "opencode-prompt-predict",
+  "version": "0.1.0",
+  "description": "DSH prompt-predict ported to OpenCode V2: inline ghost-text next-prompt suggestions via Composer.SetGhostText, Tab to accept, Esc to dismiss.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.tsx",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./gui/plugin.toml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "gui",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/core.test.mjs",
+    "typecheck": "tsc --noEmit && tsc -p gui/tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.6.0"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "peerDependenciesMeta": {
+    "@opentui/core": {
+      "optional": true
+    },
+    "@opentui/solid": {
+      "optional": true
+    },
+    "solid-js": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "opencode-plugin",
+    "prompt-prediction",
+    "composer",
+    "ghost-text"
+  ],
+  "license": "MIT"
+}
